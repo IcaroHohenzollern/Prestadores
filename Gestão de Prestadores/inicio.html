@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índice - Sistema de Mapa de Prestadores</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 3rem;
+            max-width: 800px;
+            width: 100%;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            color: #1e293b;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            color: #64748b;
+            font-size: 1.1rem;
+        }
+        
+        .status {
+            display: inline-block;
+            background: #22c55e;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+        
+        .main-link {
+            display: block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 2rem 0;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .main-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+        
+        .links-section {
+            margin-top: 2rem;
+        }
+        
+        .section-title {
+            color: #475569;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .link-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .link-card {
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-decoration: none;
+            color: #1e293b;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .link-card:hover {
+            border-color: #667eea;
+            background: white;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .link-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .link-title {
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+        
+        .link-desc {
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .footer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        @media (max-width: 640px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .link-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon">🗺️</div>
+            <h1>Sistema de Mapa de Prestadores</h1>
+            <p class="subtitle">Rede Nacional de Serviços de Guincho</p>
+            <span class="status">✅ 100% Completo e Funcional</span>
+        </div>
+        
+        <a href="index.html" class="main-link">
+            🚀 ABRIR SISTEMA PRINCIPAL
+        </a>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">114</div>
+                <div class="stat-label">Prestadores</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">27</div>
+                <div class="stat-label">Estados</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">5</div>
+                <div class="stat-label">Regiões</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Funcional</div>
+            </div>
+        </div>
+        
+        <div class="links-section">
+            <h3 class="section-title">📚 Documentação</h3>
+            <div class="link-grid">
+                <a href="SUMARIO.md" class="link-card">
+                    <div class="link-icon">📋</div>
+                    <div class="link-title">Sumário</div>
+                    <div class="link-desc">Visão geral completa</div>
+                </a>
+                
+                <a href="GUIA_RAPIDO.md" class="link-card">
+                    <div class="link-icon">⚡</div>
+                    <div class="link-title">Guia Rápido</div>
+                    <div class="link-desc">Como usar o sistema</div>
+                </a>
+                
+                <a href="README.md" class="link-card">
+                    <div class="link-icon">📖</div>
+                    <div class="link-title">README</div>
+                    <div class="link-desc">Documentação técnica</div>
+                </a>
+                
+                <a href="PERSONALIZACAO.md" class="link-card">
+                    <div class="link-icon">🔧</div>
+                    <div class="link-title">Personalização</div>
+                    <div class="link-desc">Customize o sistema</div>
+                </a>
+            </div>
+        </div>
+        
+        <div class="links-section">
+            <h3 class="section-title">🎯 Funcionalidades</h3>
+            <div style="display: grid; gap: 0.5rem; font-size: 0.95rem; color: #475569;">
+                <div>✅ Mapa interativo do Brasil com Leaflet.js</div>
+                <div>✅ 114 prestadores em todos os estados</div>
+                <div>✅ Marcadores coloridos por prioridade (A, B, C)</div>
+                <div>✅ Círculos mostrando área de cobertura</div>
+                <div>✅ Sistema completo de filtros (estado, classificação, busca)</div>
+                <div>✅ Popups informativos com detalhes completos</div>
+                <div>✅ Lista interativa no painel lateral</div>
+                <div>✅ Design responsivo (desktop, tablet, mobile)</div>
+                <div>✅ Interface profissional e moderna</div>
+            </div>
+        </div>
+        
+        <div class="links-section">
+            <h3 class="section-title">💻 Arquivos do Projeto</h3>
+            <div style="background: #f8fafc; padding: 1rem; border-radius: 8px; font-family: monospace; font-size: 0.9rem; line-height: 1.8; color: #475569;">
+                📁 Projeto/<br>
+                ├── 📄 <strong>index.html</strong> (Página principal)<br>
+                ├── 📄 README.md (Documentação técnica)<br>
+                ├── 📄 SUMARIO.md (Visão geral)<br>
+                ├── 📄 GUIA_RAPIDO.md (Guia de uso)<br>
+                ├── 📄 PERSONALIZACAO.md (Customização)<br>
+                ├── 📁 css/<br>
+                │   └── 📄 style.css (Estilos responsivos)<br>
+                └── 📁 js/<br>
+                    ├── 📄 data.js (114 prestadores)<br>
+                    └── 📄 app.js (Lógica do mapa)
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>🎉 Sistema completo e pronto para uso!</p>
+            <p>Desenvolvido com ❤️ - 2026</p>
+        </div>
+    </div>
+</body>
+</html>
